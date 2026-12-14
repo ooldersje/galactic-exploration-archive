@@ -1,9 +1,9 @@
-GALACTIC EXPLORATION ARCHIVE v1.0.3 — ACULON EMPIRE
+GALACTIC EXPLORATION ARCHIVE v1.0.3.1 — ACULON EMPIRE
 USER AND DEPLOYMENT GUIDE
 
 INSTALLATION AND UPDATES
-Android: open https://ooldersje.github.io/galactic-exploration-archive in Chrome, wait for the offline cache, then use Install app or Add to Home screen. Desktop: open the same URL in a compatible browser such as Chrome or Edge and use its installation menu. Installation availability varies by browser.
-Maintainer: export a ZIP backup, save unfinished work, upload all six deployment files to the existing repository root in one commit, wait for Pages deployment, open the app online and apply the update. Confirm v1.0.3 and verify data. Never clear browser data to force an update. Keep the same URL. Do not upload personal backups to GitHub.
+Android: open https://ooldersje.github.io/galactic-exploration-archive-0.6/ in Chrome, wait for the offline cache, then use Install app or Add to Home screen. Desktop: open the same URL in a compatible browser such as Chrome or Edge and use its installation menu. Installation availability varies by browser.
+Maintainer: export a ZIP backup, save unfinished work, upload all six deployment files to the existing repository root in one commit, wait for Pages deployment, open the app online and apply the update. Confirm v1.0.3.1 and verify data. Never clear browser data to force an update. Keep the same URL. Do not upload personal backups to GitHub.
 
 EXPLORER WORKFLOW
 Dashboard: browse counts, galaxy/region/system hierarchy, favourites, recent discoveries and saved searches. Select a count to filter the catalogue.
@@ -28,3 +28,6 @@ RESOURCE CATALOGUE UPDATE
 71 predefined resources. Existing custom and archived entries are preserved. Includes deposits, gases, biological materials and selected planetary collectibles. Not all are orbital scan deposits.
 
 Star systems: independent catalogue, colour, spectral code, configuration, system properties, CSV and backup support.
+
+REGISTRATION SHORTCUTS
+Star system registration is available directly from Dashboard > Quick registration and Catalogue > Register. Saving or cancelling returns to the Star systems catalogue.
