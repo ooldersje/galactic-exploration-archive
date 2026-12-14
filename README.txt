@@ -1,9 +1,9 @@
-GALACTIC EXPLORATION ARCHIVE v1.0 — ACULON EMPIRE
+GALACTIC EXPLORATION ARCHIVE v1.0.1 — ACULON EMPIRE
 USER AND DEPLOYMENT GUIDE
 
 INSTALLATION AND UPDATES
 Android: open https://ooldersje.github.io/galactic-exploration-archive-0.6/ in Chrome, wait for the offline cache, then use Install app or Add to Home screen. Desktop: open the same URL in a compatible browser such as Chrome or Edge and use its installation menu. Installation availability varies by browser.
-Maintainer: export a ZIP backup, save unfinished work, upload all six deployment files to the existing repository root in one commit, wait for Pages deployment, open the app online and apply the update. Confirm v1.0 and verify data. Never clear browser data to force an update. Keep the same URL. Do not upload personal backups to GitHub.
+Maintainer: export a ZIP backup, save unfinished work, upload all six deployment files to the existing repository root in one commit, wait for Pages deployment, open the app online and apply the update. Confirm v1.0.1 and verify data. Never clear browser data to force an update. Keep the same URL. Do not upload personal backups to GitHub.
 
 EXPLORER WORKFLOW
 Dashboard: browse counts, galaxy/region/system hierarchy, favourites, recent discoveries and saved searches. Select a count to filter the catalogue.
@@ -21,3 +21,5 @@ Settings: inspect storage estimates, persistent storage status, integrity and sy
 
 LIMITATIONS AND DATA OWNERSHIP
 Local-only database; no shared imperial server or cross-device sync. Browser data can be cleared or evicted. Transfer between devices by backup. Reference lists are editable starter catalogues, not exhaustive. PDF uses A4 portrait and a single detailed style. Original images are retained; large real-photo archives are not comprehensively benchmarked. Keep regular backups. No anti-AI restrictions added.
+
+Security hardening: nested archive validation, recovery validation, safer record action arguments, CSV formula neutralisation. Invalid imports are rejected before database replacement. Keep backups.
