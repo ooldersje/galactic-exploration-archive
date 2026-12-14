@@ -1,23 +1,23 @@
-GALACTIC EXPLORATION ARCHIVE v0.9 — RELEASE CANDIDATE
-ACULON EMPIRE
+GALACTIC EXPLORATION ARCHIVE v1.0 — ACULON EMPIRE
+USER AND DEPLOYMENT GUIDE
 
-UPDATE FROM v0.6
-1. Export a ZIP backup from the installed application and retain it outside the browser.
-2. Save unfinished registrations. Upload all six files to the existing GitHub repository root, replacing matching files in one commit. Keep the existing URL, including its repository path.
-3. Wait for GitHub Pages deployment to finish. Open the installed app online. Close and reopen if necessary. Select Apply update when offered. Confirm the header says v0.9. Do not clear browser data or uninstall to force an update.
-4. Verify discovery counts, photos, drafts, custom references and saved searches. Test offline launch again. If data is missing, stop and retain the original backup before attempting restoration.
-5. The new Check for updates button requests a service worker update check. Offline checks can fail normally.
+INSTALLATION AND UPDATES
+Android: open https://ooldersje.github.io/galactic-exploration-archive-0.6/ in Chrome, wait for the offline cache, then use Install app or Add to Home screen. Desktop: open the same URL in a compatible browser such as Chrome or Edge and use its installation menu. Installation availability varies by browser.
+Maintainer: export a ZIP backup, save unfinished work, upload all six deployment files to the existing repository root in one commit, wait for Pages deployment, open the app online and apply the update. Confirm v1.0 and verify data. Never clear browser data to force an update. Keep the same URL. Do not upload personal backups to GitHub.
 
-DAILY USE
-Dashboard: browse counts, hierarchy, recent and favourite discoveries.
-Register: select catalogue, enter identification and optional survey fields; save the discovery. Drafts are stored locally. Recovery contains unfinished drafts, deleted records and previous versions.
-Search: combine filters, save presets, switch grid/list and export matching records.
-References: maintain classifications; archive obsolete entries rather than deleting historical descriptions.
-Exports: PDF for publication, CSV for tabular data, ZIP/JSON for backups. Coordinate privacy excludes the entire points-of-interest field, including names, to prevent embedded coordinate disclosure. Review free-text notes and photographs separately before publishing.
-Settings: check integrity, storage estimates and persistent storage status; run isolated benchmarks.
+EXPLORER WORKFLOW
+Dashboard: browse counts, galaxy/region/system hierarchy, favourites, recent discoveries and saved searches. Select a count to filter the catalogue.
+Register: choose Planet (also moons), Flora, Fauna or Mineral. Enter original name and required location or parent world. Custom names are optional. Expand sections as needed. Save incomplete surveys with unknown fields blank. For moons choose a parent planet in the same system if known. Register the world before associated discoveries.
+Planetary surveys: enter biome, exact planetary type, weather, sentinel activity, environment, resources, survey counts and points of interest. Select twelve portal glyphs or leave the address blank. Known weather descriptions classify automatically; ambiguous descriptions require a manual choice. Enter in-game totals separately from locally catalogued counts.
+Flora: record growth form, age, roots, nutrient source, habitat, size, colours, resources and observations.
+Fauna: record body form, rarity, behaviour, diet, activity, distribution, dimensions, locomotion, physical traits, feeding and companion properties.
+Minerals: record formation, metal content, texture, transparency, abundance, mining equipment and resources.
+All catalogues: add discoverer, date, notes, tags, favourites, Atlas upload status and photographs. Associated records support coordinates and local environment. Drafts preserve unfinished fields and pending photos; wait for the saved status. Save discovery to commit it. Edit existing records from their profiles. Duplicate warnings allow intentional separate records.
+Search: combine location, text, environmental and catalogue filters; remove individual filter chips; save presets; switch grid/list; sort and navigate pages. PDF results cover all matches, not only the current page. Open a record for its profile, related discoveries and photograph gallery.
+References: select a category, search, add, edit, archive or restore entries. Historical record descriptions remain textual; editing a reference does not rename old records automatically.
+Exports: configure the standard detailed imperial PDF, scope, title, author, organisation, date, introduction, content and privacy. Review notes and photographs manually for private information. Disabling coordinates excludes the whole point-of-interest field. CSV exports catalogue data without photos. ZIP and JSON preserve archive data; ZIP stores photos separately and deduplicates identical files. Keep backups outside browser storage. Import supports replacement or merge with ID conflict policy; replacement removes current data. Use only GEA-generated ZIP backups.
+Recovery: restore deleted records, previous versions and unfinished drafts. Restore parent worlds before dependent records. Review potential duplicates manually; no automatic merging.
+Settings: inspect storage estimates, persistent storage status, integrity and synthetic benchmarks. Benchmarks do not alter the live archive and do not measure permanent database writes. Storage persistence is browser-dependent.
 
-LIMITS
-Local-only data; no shared imperial database or cloud sync. Browser storage can be cleared or evicted. ZIP backups use the GEA format. Synthetic benchmarks do not measure real screenshot storage or permanent write performance. Reference lists are editable starter catalogues, not guaranteed exhaustive. PDF uses the standard detailed format. Keep the same hosting URL for updates.
-
-RELEASE TEST
-Verify update from v0.6, data retention, offline restart, PDF privacy, backup round-trip, registration/search and recovery. Live update and full browser regression testing are pending.
+LIMITATIONS AND DATA OWNERSHIP
+Local-only database; no shared imperial server or cross-device sync. Browser data can be cleared or evicted. Transfer between devices by backup. Reference lists are editable starter catalogues, not exhaustive. PDF uses A4 portrait and a single detailed style. Original images are retained; large real-photo archives are not comprehensively benchmarked. Keep regular backups. No anti-AI restrictions added.
