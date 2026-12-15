@@ -1,9 +1,9 @@
-GALACTIC EXPLORATION ARCHIVE v1.0.4.3 — ACULON EMPIRE
+GALACTIC EXPLORATION ARCHIVE v1.0.4.4 — ACULON EMPIRE
 USER AND DEPLOYMENT GUIDE
 
 INSTALLATION AND UPDATES
 Android: open https://ooldersje.github.io/galactic-exploration-archive-0.6/ in Chrome, wait for the offline cache, then use Install app or Add to Home screen. Desktop: open the same URL in a compatible browser such as Chrome or Edge and use its installation menu. Installation availability varies by browser.
-Maintainer: export a ZIP backup, save unfinished work, upload all six deployment files to the existing repository root in one commit, wait for Pages deployment, open the app online and apply the update. Confirm v1.0.4.3 and verify data. Never clear browser data to force an update. Keep the same URL. Do not upload personal backups to GitHub.
+Maintainer: export a ZIP backup, save unfinished work, upload all six deployment files to the existing repository root in one commit, wait for Pages deployment, open the app online and apply the update. Confirm v1.0.4.4 and verify data. Never clear browser data to force an update. Keep the same URL. Do not upload personal backups to GitHub.
 
 EXPLORER WORKFLOW
 Dashboard: browse counts, galaxy/region/system hierarchy, favourites, recent discoveries and saved searches. Select a count to filter the catalogue.
@@ -42,6 +42,8 @@ COORDINATES: Explore > Coordinates converts portal glyphs, signed region coordin
 
 Galactic map: select a galaxy, rotate, zoom, filter and inspect registered systems. Conflicting or missing portal coordinates remain unmapped. Vertical scale exaggerated. No exact intra-region star positions.
 
-Version 1.0.4.3: luminous markers, schematic occupied-region outlines, labels, pan mode, focus, coordinate-unit distances and PNG export. Region outlines are not territorial boundaries.
+Version 1.0.4.4: luminous markers, schematic occupied-region outlines, labels, pan mode, focus, coordinate-unit distances and PNG export. Region outlines are not territorial boundaries.
 
 Map location filter: galaxy-specific dropdown grouped by regions and star systems; exact selection, reset on galaxy change.
+
+Camera focus fix: Focus selected locks the camera to the selected system through zoom, rotation and resize. Release focus, manual pan, reset, filter changes or selecting another system unlock it.
