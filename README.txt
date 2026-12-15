@@ -1,9 +1,9 @@
-GALACTIC EXPLORATION ARCHIVE v1.0.4.1 — ACULON EMPIRE
+GALACTIC EXPLORATION ARCHIVE v1.0.4.2 — ACULON EMPIRE
 USER AND DEPLOYMENT GUIDE
 
 INSTALLATION AND UPDATES
 Android: open https://ooldersje.github.io/galactic-exploration-archive-0.6/ in Chrome, wait for the offline cache, then use Install app or Add to Home screen. Desktop: open the same URL in a compatible browser such as Chrome or Edge and use its installation menu. Installation availability varies by browser.
-Maintainer: export a ZIP backup, save unfinished work, upload all six deployment files to the existing repository root in one commit, wait for Pages deployment, open the app online and apply the update. Confirm v1.0.4.1 and verify data. Never clear browser data to force an update. Keep the same URL. Do not upload personal backups to GitHub.
+Maintainer: export a ZIP backup, save unfinished work, upload all six deployment files to the existing repository root in one commit, wait for Pages deployment, open the app online and apply the update. Confirm v1.0.4.2 and verify data. Never clear browser data to force an update. Keep the same URL. Do not upload personal backups to GitHub.
 
 EXPLORER WORKFLOW
 Dashboard: browse counts, galaxy/region/system hierarchy, favourites, recent discoveries and saved searches. Select a count to filter the catalogue.
@@ -41,3 +41,5 @@ Weather registration: biome-filtered dropdown with automatic classification, exp
 COORDINATES: Explore > Coordinates converts portal glyphs, signed region coordinates and signal booster addresses offline. Planet registration displays derived coordinates automatically. Galaxy is not encoded; valid encoding does not guarantee a reachable system.
 
 Galactic map: select a galaxy, rotate, zoom, filter and inspect registered systems. Conflicting or missing portal coordinates remain unmapped. Vertical scale exaggerated. No exact intra-region star positions.
+
+Version 1.0.4.2: luminous markers, schematic occupied-region outlines, labels, pan mode, focus, coordinate-unit distances and PNG export. Region outlines are not territorial boundaries.
