@@ -1,6 +1,8 @@
-GEA v1.0.6 — Production release
-Back up your existing production archive. Restore the genuine master ZIP as a new version on Google Drive BEFORE synchronising. Never import synthetic stress data into production. Replace all six files in the existing production GitHub Pages repository. Check for updates and apply the update. Existing IndexedDB GEA-v01 retained. Master import merges new discoveries and stellar metadata, skips existing/conflicting records, and excludes drafts, history and deleted records. 200 MiB limit. Existing official records are not automatically corrected.
+GEA v1.0.7 — Cross-Platform Update
 
-Version 1.0.6.1: deploy the separate Worker script first. Version checks every 60 seconds while visible. First successful online sync establishes baseline; local ZIP imports do not acknowledge remote version.
+Back up your existing archive before updating. Replace the six files in the existing repository root: https://github.com/ooldersje/galactic-exploration-archive-0.6
+Keep the existing Pages URL and browser installation. After deployment, open GEA, check for updates, save unfinished work and apply the update.
 
-Version 1.0.6.2: added planetary glyph address guidance. Replace index.html and sw.js; no Worker or database changes required.
+Includes approved adaptive navigation, landscape and desktop layouts, photographic viewer and widescreen cartography. Original production IndexedDB identifier, master database keys, Cloudflare endpoint, manifest identity and service worker scope retained. No Worker changes required.
+
+Production integration requires live testing: existing records, update notifications, master ZIP sync, offline launch. Chrome Android and desktop tested by user during Alpha 2; Edge, Firefox and Safari remain unverified.
