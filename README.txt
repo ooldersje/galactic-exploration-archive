@@ -6,3 +6,6 @@ Keep the existing Pages URL and browser installation. After deployment, open GEA
 Includes approved adaptive navigation, landscape and desktop layouts, photographic viewer and widescreen cartography. Original production IndexedDB identifier, master database keys, Cloudflare endpoint, manifest identity and service worker scope retained. No Worker changes required.
 
 Production integration requires live testing: existing records, update notifications, master ZIP sync, offline launch. Chrome Android and desktop tested by user during Alpha 2; Edge, Firefox and Safari remain unverified.
+
+
+v1.0.7.1: Restore missing cartography workspace CSS and bound fullscreen to viewport; scrollable panels and map-only layout.
