@@ -9,3 +9,5 @@ Production integration requires live testing: existing records, update notificat
 
 
 v1.0.7.1: Restore missing cartography workspace CSS and bound fullscreen to viewport; scrollable panels and map-only layout.
+
+ v1.0.7.2: Portrait fullscreen uses natural-height stacked panels and a single scroll container. Landscape and desktop unchanged.
