@@ -11,3 +11,6 @@ Production integration requires live testing: existing records, update notificat
 v1.0.7.1: Restore missing cartography workspace CSS and bound fullscreen to viewport; scrollable panels and map-only layout.
 
  v1.0.7.2: Portrait fullscreen uses natural-height stacked panels and a single scroll container. Landscape and desktop unchanged.
+
+
+v1.0.7.3: Adds 12 true Exotic weather descriptions, all classified Clear (No storms). Existing archives and restored backups receive missing references automatically; existing records, user-added and archived references, and ZIP schema remain intact. Mega Exotic weather is unchanged.
